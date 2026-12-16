@@ -1,3 +1,4 @@
 render/
 out/*.mp4
 src/__pycache__/
+preview/*.mp4
